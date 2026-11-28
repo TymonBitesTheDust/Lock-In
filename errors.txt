@@ -1,0 +1,440 @@
+15:> Task :build-logic:convention:checkKotlinGradlePluginConfigurationErrors SKIPPED
+16:> Task :build-logic:convention:pluginDescriptors
+17:> Task :build-logic:convention:processResources
+18:> Task :build-logic:convention:compileKotlin
+19:> Task :build-logic:convention:compileJava NO-SOURCE
+20:> Task :build-logic:convention:classes
+21:> Task :build-logic:convention:jar
+22:> Task :core:timer:checkKotlinGradlePluginConfigurationErrors SKIPPED
+23:> Task :core:model:checkKotlinGradlePluginConfigurationErrors SKIPPED
+24:> Task :core:timer:processTestResources NO-SOURCE
+25:> Task :core:timer:processResources NO-SOURCE
+26:> Task :core:model:processResources NO-SOURCE
+27:> Task :core:model:processTestResources NO-SOURCE
+28:> Task :app:preBuild UP-TO-DATE
+29:> Task :app:preDebugBuild UP-TO-DATE
+30:> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+31:> Task :core:data:preBuild UP-TO-DATE
+32:> Task :core:data:preDebugBuild UP-TO-DATE
+33:> Task :core:data:processDebugNavigationResources
+34:> Task :core:database:preBuild UP-TO-DATE
+35:> Task :app:generateDebugResValues
+36:> Task :core:database:preDebugBuild UP-TO-DATE
+37:> Task :app:generateDebugResources
+38:> Task :core:database:processDebugNavigationResources FROM-CACHE
+39:> Task :core:designsystem:preBuild UP-TO-DATE
+40:> Task :core:designsystem:preDebugBuild UP-TO-DATE
+41:> Task :core:designsystem:processDebugNavigationResources
+42:> Task :core:network:preBuild UP-TO-DATE
+43:> Task :core:network:preDebugBuild UP-TO-DATE
+44:> Task :core:network:processDebugNavigationResources FROM-CACHE
+45:> Task :feature:blocker:preBuild UP-TO-DATE
+46:> Task :feature:blocker:preDebugBuild UP-TO-DATE
+47:> Task :feature:blocker:processDebugNavigationResources FROM-CACHE
+48:> Task :feature:groups:preBuild UP-TO-DATE
+49:> Task :feature:groups:preDebugBuild UP-TO-DATE
+50:> Task :feature:groups:processDebugNavigationResources FROM-CACHE
+51:> Task :feature:planner:preBuild UP-TO-DATE
+52:> Task :feature:planner:preDebugBuild UP-TO-DATE
+53:> Task :feature:planner:processDebugNavigationResources FROM-CACHE
+54:> Task :feature:settings:preBuild UP-TO-DATE
+55:> Task :feature:settings:preDebugBuild UP-TO-DATE
+56:> Task :feature:settings:processDebugNavigationResources FROM-CACHE
+57:> Task :feature:stats:preBuild UP-TO-DATE
+58:> Task :feature:stats:preDebugBuild UP-TO-DATE
+59:> Task :feature:stats:processDebugNavigationResources FROM-CACHE
+60:> Task :feature:subjects:preBuild UP-TO-DATE
+61:> Task :feature:subjects:preDebugBuild UP-TO-DATE
+62:> Task :feature:subjects:processDebugNavigationResources FROM-CACHE
+63:> Task :feature:timer:preBuild UP-TO-DATE
+64:> Task :feature:timer:preDebugBuild UP-TO-DATE
+65:> Task :feature:timer:processDebugNavigationResources
+66:> Task :system:blocker:preBuild UP-TO-DATE
+67:> Task :system:blocker:preDebugBuild UP-TO-DATE
+68:> Task :system:blocker:processDebugNavigationResources FROM-CACHE
+69:> Task :system:presence:preBuild UP-TO-DATE
+70:> Task :system:presence:preDebugBuild UP-TO-DATE
+71:> Task :system:presence:processDebugNavigationResources
+72:> Task :system:timer:preBuild UP-TO-DATE
+73:> Task :system:timer:preDebugBuild UP-TO-DATE
+74:> Task :system:timer:processDebugNavigationResources
+75:> Task :app:packageDebugResources
+76:> Task :core:data:generateDebugResources
+77:> Task :core:data:packageDebugResources
+78:> Task :core:data:parseDebugLocalResources
+79:> Task :core:data:generateDebugRFile
+80:> Task :core:database:generateDebugResources FROM-CACHE
+81:> Task :core:database:packageDebugResources
+82:> Task :core:database:parseDebugLocalResources FROM-CACHE
+83:> Task :core:database:generateDebugRFile
+84:> Task :app:processDebugNavigationResources
+85:> Task :app:parseDebugLocalResources
+86:> Task :app:generateDebugRFile
+87:> Task :core:database:javaPreCompileDebug
+88:> Task :core:data:javaPreCompileDebug
+89:> Task :core:designsystem:generateDebugResources
+90:> Task :core:designsystem:packageDebugResources
+91:> Task :core:designsystem:parseDebugLocalResources
+92:> Task :core:designsystem:generateDebugRFile
+93:> Task :core:designsystem:javaPreCompileDebug
+94:> Task :core:network:generateDebugResources FROM-CACHE
+95:> Task :core:network:packageDebugResources
+96:> Task :core:network:parseDebugLocalResources FROM-CACHE
+97:> Task :core:network:generateDebugRFile
+98:> Task :core:network:javaPreCompileDebug FROM-CACHE
+99:> Task :feature:blocker:generateDebugResources FROM-CACHE
+100:> Task :feature:blocker:packageDebugResources
+101:> Task :feature:blocker:parseDebugLocalResources FROM-CACHE
+102:> Task :feature:blocker:generateDebugRFile
+103:> Task :feature:blocker:javaPreCompileDebug FROM-CACHE
+104:> Task :feature:groups:generateDebugResources FROM-CACHE
+105:> Task :feature:groups:packageDebugResources
+106:> Task :feature:groups:parseDebugLocalResources FROM-CACHE
+107:> Task :feature:groups:generateDebugRFile
+108:> Task :feature:groups:javaPreCompileDebug FROM-CACHE
+109:> Task :feature:planner:generateDebugResources FROM-CACHE
+110:> Task :feature:planner:packageDebugResources
+111:> Task :feature:planner:parseDebugLocalResources FROM-CACHE
+112:> Task :feature:planner:generateDebugRFile
+113:> Task :feature:planner:javaPreCompileDebug FROM-CACHE
+114:> Task :feature:settings:generateDebugResources FROM-CACHE
+115:> Task :feature:settings:packageDebugResources
+116:> Task :feature:settings:parseDebugLocalResources FROM-CACHE
+117:> Task :feature:settings:generateDebugRFile
+118:> Task :feature:settings:javaPreCompileDebug FROM-CACHE
+119:> Task :feature:stats:generateDebugResources FROM-CACHE
+120:> Task :feature:stats:packageDebugResources
+121:> Task :feature:stats:parseDebugLocalResources FROM-CACHE
+122:> Task :feature:stats:generateDebugRFile
+123:> Task :feature:stats:javaPreCompileDebug FROM-CACHE
+124:> Task :feature:subjects:generateDebugResources FROM-CACHE
+125:> Task :feature:subjects:packageDebugResources
+126:> Task :feature:subjects:parseDebugLocalResources FROM-CACHE
+127:> Task :feature:subjects:generateDebugRFile
+128:> Task :feature:subjects:javaPreCompileDebug FROM-CACHE
+129:> Task :feature:timer:generateDebugResources
+130:> Task :feature:timer:packageDebugResources
+131:> Task :feature:timer:parseDebugLocalResources
+132:> Task :feature:timer:generateDebugRFile
+133:> Task :feature:timer:javaPreCompileDebug FROM-CACHE
+134:> Task :system:blocker:generateDebugResources FROM-CACHE
+135:> Task :system:blocker:packageDebugResources
+136:> Task :system:blocker:parseDebugLocalResources FROM-CACHE
+137:> Task :system:blocker:generateDebugRFile
+138:> Task :system:blocker:javaPreCompileDebug FROM-CACHE
+139:> Task :system:presence:generateDebugResources
+140:> Task :system:presence:packageDebugResources
+141:> Task :system:presence:parseDebugLocalResources
+142:> Task :system:presence:generateDebugRFile
+143:> Task :system:presence:javaPreCompileDebug FROM-CACHE
+144:> Task :system:timer:generateDebugResources
+145:> Task :system:timer:packageDebugResources
+146:> Task :system:timer:parseDebugLocalResources
+147:> Task :system:timer:generateDebugRFile
+148:> Task :system:timer:javaPreCompileDebug FROM-CACHE
+149:> Task :app:javaPreCompileDebug FROM-CACHE
+150:> Task :app:generateDebugAssets UP-TO-DATE
+151:> Task :core:data:generateDebugAssets UP-TO-DATE
+152:> Task :core:data:mergeDebugAssets
+153:> Task :core:database:generateDebugAssets UP-TO-DATE
+154:> Task :core:database:mergeDebugAssets
+155:> Task :core:designsystem:generateDebugAssets UP-TO-DATE
+156:> Task :core:designsystem:mergeDebugAssets
+157:> Task :core:network:generateDebugAssets UP-TO-DATE
+158:> Task :core:network:mergeDebugAssets
+159:> Task :feature:blocker:generateDebugAssets UP-TO-DATE
+160:> Task :feature:blocker:mergeDebugAssets
+161:> Task :feature:groups:generateDebugAssets UP-TO-DATE
+162:> Task :feature:groups:mergeDebugAssets
+163:> Task :feature:planner:generateDebugAssets UP-TO-DATE
+164:> Task :feature:planner:mergeDebugAssets
+165:> Task :feature:settings:generateDebugAssets UP-TO-DATE
+166:> Task :feature:settings:mergeDebugAssets
+167:> Task :feature:stats:generateDebugAssets UP-TO-DATE
+168:> Task :feature:stats:mergeDebugAssets
+169:> Task :feature:subjects:generateDebugAssets UP-TO-DATE
+170:> Task :feature:subjects:mergeDebugAssets
+171:> Task :feature:timer:generateDebugAssets UP-TO-DATE
+172:> Task :feature:timer:mergeDebugAssets
+173:> Task :system:blocker:generateDebugAssets UP-TO-DATE
+174:> Task :system:blocker:mergeDebugAssets
+175:> Task :system:presence:generateDebugAssets UP-TO-DATE
+176:> Task :system:presence:mergeDebugAssets
+177:> Task :system:timer:generateDebugAssets UP-TO-DATE
+178:> Task :system:timer:mergeDebugAssets
+179:> Task :app:mergeDebugAssets
+180:> Task :app:compressDebugAssets
+181:> Task :app:generateDebugGlobalSynthetics
+182:> Task :app:checkDebugDuplicateClasses
+183:> Task :app:desugarDebugFileDependencies
+184:> Task :core:model:compileKotlin
+185:> Task :core:model:compileJava NO-SOURCE
+186:> Task :core:model:classes UP-TO-DATE
+187:> Task :core:timer:compileKotlin
+188:> Task :core:timer:compileJava NO-SOURCE
+189:> Task :core:timer:classes UP-TO-DATE
+190:> Task :core:model:jar
+191:> Task :core:timer:jar
+192:> Task :core:model:compileTestKotlin
+193:> Task :core:model:compileTestJava NO-SOURCE
+194:> Task :core:model:testClasses UP-TO-DATE
+195:> Task :core:model:test
+196:> Task :core:timer:compileTestKotlin
+197:> Task :core:timer:compileTestJava NO-SOURCE
+198:> Task :core:timer:testClasses UP-TO-DATE
+199:> Task :core:database:kspDebugKotlin
+200:> Task :core:timer:test
+201:> Task :core:database:compileDebugKotlin
+202:> Task :core:network:kspDebugKotlin
+203:> Task :app:mergeExtDexDebug
+204:> Task :core:designsystem:compileDebugKotlin
+205:> Task :core:designsystem:compileDebugJavaWithJavac NO-SOURCE
+206:> Task :core:database:compileDebugJavaWithJavac
+207:> Task :core:designsystem:bundleLibCompileToJarDebug
+208:> Task :core:designsystem:bundleLibRuntimeToJarDebug
+209:> Task :core:database:processDebugJavaRes
+210:> Task :core:database:transformDebugClassesWithAsm
+211:> Task :core:designsystem:processDebugJavaRes
+212:> Task :core:database:bundleLibCompileToJarDebug
+213:> Task :core:database:bundleLibRuntimeToJarDebug
+214:> Task :core:designsystem:bundleLibRuntimeToDirDebug
+216:> Task :core:network:compileDebugKotlin
+220:> Task :core:database:bundleLibRuntimeToDirDebug
+221:> Task :core:network:processDebugJavaRes
+222:> Task :core:data:kspDebugKotlin
+223:> Task :core:data:writeDebugAarMetadata
+224:> Task :core:network:compileDebugJavaWithJavac
+225:> Task :core:database:writeDebugAarMetadata
+226:> Task :core:designsystem:writeDebugAarMetadata
+227:> Task :core:network:transformDebugClassesWithAsm
+228:> Task :core:network:writeDebugAarMetadata
+229:> Task :core:network:bundleLibCompileToJarDebug
+230:> Task :core:network:bundleLibRuntimeToJarDebug
+231:> Task :feature:blocker:writeDebugAarMetadata
+233:> Task :core:data:compileDebugKotlin
+236:> Task :core:network:bundleLibRuntimeToDirDebug
+237:> Task :feature:groups:writeDebugAarMetadata
+238:> Task :core:data:processDebugJavaRes
+239:> Task :feature:settings:writeDebugAarMetadata
+240:> Task :feature:planner:writeDebugAarMetadata
+241:> Task :feature:subjects:writeDebugAarMetadata
+242:> Task :feature:stats:writeDebugAarMetadata
+243:> Task :feature:timer:writeDebugAarMetadata
+244:> Task :system:blocker:writeDebugAarMetadata
+245:> Task :system:presence:writeDebugAarMetadata
+246:> Task :system:timer:writeDebugAarMetadata
+247:> Task :app:mapDebugSourceSetPaths
+248:> Task :app:checkDebugAarMetadata
+249:> Task :app:compileDebugNavigationResources
+250:> Task :app:createDebugCompatibleScreenManifests
+251:> Task :app:extractDeepLinksDebug
+252:> Task :core:data:extractDeepLinksDebug
+253:> Task :core:data:compileDebugJavaWithJavac
+254:> Task :core:data:processDebugManifest
+255:> Task :core:database:extractDeepLinksDebug FROM-CACHE
+256:> Task :core:database:processDebugManifest
+257:> Task :core:designsystem:extractDeepLinksDebug FROM-CACHE
+258:> Task :core:data:transformDebugClassesWithAsm
+259:> Task :core:designsystem:processDebugManifest
+260:> Task :core:data:bundleLibCompileToJarDebug
+261:> Task :core:data:bundleLibRuntimeToJarDebug
+262:> Task :feature:blocker:kspDebugKotlin
+263:> Task :feature:groups:kspDebugKotlin
+264:> Task :app:mergeDebugResources
+265:> Task :feature:blocker:compileDebugKotlin
+266:> Task :feature:planner:kspDebugKotlin
+267:> Task :feature:groups:compileDebugKotlin
+268:> Task :feature:groups:compileDebugJavaWithJavac
+269:> Task :feature:blocker:compileDebugJavaWithJavac
+270:> Task :feature:blocker:transformDebugClassesWithAsm
+271:> Task :feature:blocker:bundleLibCompileToJarDebug
+272:> Task :feature:groups:transformDebugClassesWithAsm
+273:> Task :feature:groups:bundleLibCompileToJarDebug
+274:> Task :feature:planner:compileDebugKotlin
+275:> Task :feature:planner:compileDebugJavaWithJavac
+276:> Task :feature:settings:kspDebugKotlin
+277:> Task :feature:planner:transformDebugClassesWithAsm
+278:> Task :feature:stats:kspDebugKotlin
+279:> Task :feature:planner:bundleLibCompileToJarDebug
+280:> Task :feature:settings:compileDebugKotlin
+281:> Task :feature:settings:compileDebugJavaWithJavac
+282:> Task :feature:settings:transformDebugClassesWithAsm
+283:> Task :feature:stats:compileDebugKotlin
+284:> Task :feature:subjects:kspDebugKotlin
+285:> Task :feature:stats:compileDebugJavaWithJavac
+286:> Task :feature:settings:bundleLibCompileToJarDebug
+287:> Task :feature:stats:transformDebugClassesWithAsm
+288:> Task :feature:stats:bundleLibCompileToJarDebug
+289:> Task :feature:subjects:compileDebugKotlin
+290:> Task :feature:subjects:compileDebugJavaWithJavac
+291:> Task :feature:subjects:transformDebugClassesWithAsm
+292:> Task :feature:timer:kspDebugKotlin
+293:> Task :feature:subjects:bundleLibCompileToJarDebug
+294:> Task :system:blocker:kspDebugKotlin
+295:> Task :system:blocker:compileDebugKotlin
+296:> Task :system:blocker:compileDebugJavaWithJavac
+297:> Task :feature:timer:compileDebugKotlin
+298:> Task :feature:timer:compileDebugJavaWithJavac
+299:> Task :system:blocker:transformDebugClassesWithAsm
+300:> Task :feature:timer:transformDebugClassesWithAsm
+301:> Task :system:blocker:bundleLibCompileToJarDebug
+302:> Task :feature:timer:bundleLibCompileToJarDebug
+303:> Task :feature:blocker:processDebugJavaRes
+304:> Task :feature:groups:processDebugJavaRes
+305:> Task :feature:planner:processDebugJavaRes
+306:> Task :feature:settings:processDebugJavaRes
+307:> Task :feature:stats:processDebugJavaRes
+308:> Task :feature:subjects:processDebugJavaRes
+309:> Task :feature:timer:processDebugJavaRes
+310:> Task :system:blocker:processDebugJavaRes
+311:> Task :feature:timer:bundleLibRuntimeToDirDebug
+312:> Task :system:presence:kspDebugKotlin
+313:> Task :feature:planner:bundleLibRuntimeToDirDebug
+314:> Task :system:presence:compileDebugKotlin
+315:> Task :system:presence:compileDebugJavaWithJavac
+316:> Task :system:timer:kspDebugKotlin
+317:> Task :feature:stats:bundleLibRuntimeToDirDebug
+318:> Task :system:presence:transformDebugClassesWithAsm
+319:> Task :system:presence:processDebugJavaRes
+320:> Task :system:presence:bundleLibCompileToJarDebug
+321:> Task :feature:subjects:bundleLibRuntimeToDirDebug
+322:> Task :feature:blocker:bundleLibRuntimeToDirDebug
+323:> Task :feature:settings:bundleLibRuntimeToDirDebug
+324:> Task :feature:groups:bundleLibRuntimeToDirDebug
+325:> Task :system:presence:bundleLibRuntimeToDirDebug
+326:> Task :system:blocker:bundleLibRuntimeToDirDebug
+327:> Task :feature:timer:bundleLibRuntimeToJarDebug
+328:> Task :core:data:bundleLibRuntimeToDirDebug
+329:> Task :feature:planner:bundleLibRuntimeToJarDebug
+330:> Task :feature:stats:bundleLibRuntimeToJarDebug
+331:> Task :feature:subjects:bundleLibRuntimeToJarDebug
+332:> Task :feature:blocker:bundleLibRuntimeToJarDebug
+333:> Task :feature:settings:bundleLibRuntimeToJarDebug
+334:> Task :feature:groups:bundleLibRuntimeToJarDebug
+335:> Task :system:blocker:bundleLibRuntimeToJarDebug
+336:> Task :system:presence:bundleLibRuntimeToJarDebug
+337:> Task :core:network:extractDeepLinksDebug FROM-CACHE
+338:> Task :feature:blocker:extractDeepLinksDebug FROM-CACHE
+339:> Task :feature:blocker:processDebugManifest
+340:> Task :feature:groups:extractDeepLinksDebug FROM-CACHE
+341:> Task :core:network:processDebugManifest
+342:> Task :feature:planner:extractDeepLinksDebug FROM-CACHE
+343:> Task :feature:groups:processDebugManifest
+344:> Task :feature:settings:extractDeepLinksDebug FROM-CACHE
+345:> Task :feature:planner:processDebugManifest
+346:> Task :feature:stats:extractDeepLinksDebug FROM-CACHE
+347:> Task :feature:stats:processDebugManifest
+348:> Task :feature:subjects:extractDeepLinksDebug FROM-CACHE
+349:> Task :feature:settings:processDebugManifest
+350:> Task :feature:timer:extractDeepLinksDebug FROM-CACHE
+351:> Task :feature:subjects:processDebugManifest
+352:> Task :feature:timer:processDebugManifest
+353:> Task :system:blocker:extractDeepLinksDebug FROM-CACHE
+354:> Task :system:presence:extractDeepLinksDebug FROM-CACHE
+355:> Task :system:blocker:processDebugManifest
+356:> Task :system:presence:processDebugManifest
+357:> Task :system:timer:extractDeepLinksDebug FROM-CACHE
+358:> Task :core:data:mapDebugSourceSetPaths
+359:> Task :core:data:compileDebugLibraryResources
+360:> Task :system:timer:processDebugManifest
+361:> Task :core:database:mapDebugSourceSetPaths
+362:> Task :core:database:compileDebugLibraryResources FROM-CACHE
+363:> Task :core:designsystem:mapDebugSourceSetPaths
+364:> Task :system:timer:compileDebugKotlin
+365:> Task :app:processDebugMainManifest
+366:> Task :system:timer:processDebugJavaRes
+367:> Task :app:processDebugManifest
+368:> Task :app:processDebugManifestForPackage
+369:> Task :core:network:mapDebugSourceSetPaths
+370:> Task :system:timer:compileDebugJavaWithJavac
+371:> Task :core:network:compileDebugLibraryResources FROM-CACHE
+372:> Task :feature:blocker:mapDebugSourceSetPaths
+373:> Task :feature:blocker:compileDebugLibraryResources FROM-CACHE
+374:> Task :feature:groups:mapDebugSourceSetPaths
+375:> Task :feature:groups:compileDebugLibraryResources FROM-CACHE
+376:> Task :feature:planner:mapDebugSourceSetPaths
+377:> Task :feature:planner:compileDebugLibraryResources FROM-CACHE
+378:> Task :feature:settings:mapDebugSourceSetPaths
+379:> Task :feature:settings:compileDebugLibraryResources FROM-CACHE
+380:> Task :feature:stats:mapDebugSourceSetPaths
+381:> Task :feature:stats:compileDebugLibraryResources FROM-CACHE
+382:> Task :system:timer:transformDebugClassesWithAsm
+383:> Task :feature:subjects:mapDebugSourceSetPaths
+384:> Task :system:timer:bundleLibCompileToJarDebug
+385:> Task :core:designsystem:compileDebugLibraryResources
+386:> Task :system:timer:bundleLibRuntimeToDirDebug
+387:> Task :system:timer:bundleLibRuntimeToJarDebug
+388:> Task :feature:subjects:compileDebugLibraryResources FROM-CACHE
+389:> Task :feature:timer:mapDebugSourceSetPaths
+390:> Task :feature:timer:compileDebugLibraryResources
+391:> Task :system:blocker:mapDebugSourceSetPaths
+392:> Task :system:blocker:compileDebugLibraryResources FROM-CACHE
+393:> Task :system:presence:mapDebugSourceSetPaths
+394:> Task :system:presence:compileDebugLibraryResources
+395:> Task :system:timer:mapDebugSourceSetPaths
+396:> Task :app:mergeLibDexDebug
+397:> Task :app:mergeDebugJniLibFolders
+398:> Task :system:timer:compileDebugLibraryResources
+399:> Task :core:data:mergeDebugJniLibFolders
+400:> Task :core:data:mergeDebugNativeLibs NO-SOURCE
+401:> Task :core:data:copyDebugJniLibsProjectOnly
+402:> Task :app:processDebugResources
+403:> Task :core:designsystem:mergeDebugJniLibFolders
+404:> Task :core:designsystem:mergeDebugNativeLibs NO-SOURCE
+405:> Task :core:database:mergeDebugJniLibFolders
+406:> Task :core:database:mergeDebugNativeLibs NO-SOURCE
+407:> Task :core:designsystem:copyDebugJniLibsProjectOnly
+408:> Task :core:database:copyDebugJniLibsProjectOnly
+409:> Task :feature:blocker:mergeDebugJniLibFolders
+410:> Task :core:network:mergeDebugJniLibFolders
+411:> Task :core:network:mergeDebugNativeLibs NO-SOURCE
+412:> Task :feature:blocker:mergeDebugNativeLibs NO-SOURCE
+413:> Task :feature:blocker:copyDebugJniLibsProjectOnly
+414:> Task :core:network:copyDebugJniLibsProjectOnly
+415:> Task :feature:groups:mergeDebugJniLibFolders
+416:> Task :feature:planner:mergeDebugJniLibFolders
+417:> Task :feature:groups:mergeDebugNativeLibs NO-SOURCE
+418:> Task :feature:planner:mergeDebugNativeLibs NO-SOURCE
+419:> Task :feature:planner:copyDebugJniLibsProjectOnly
+420:> Task :feature:groups:copyDebugJniLibsProjectOnly
+421:> Task :feature:settings:mergeDebugJniLibFolders
+422:> Task :feature:stats:mergeDebugJniLibFolders
+423:> Task :feature:settings:mergeDebugNativeLibs NO-SOURCE
+424:> Task :feature:stats:mergeDebugNativeLibs NO-SOURCE
+425:> Task :feature:stats:copyDebugJniLibsProjectOnly
+426:> Task :feature:settings:copyDebugJniLibsProjectOnly
+427:> Task :feature:timer:mergeDebugJniLibFolders
+428:> Task :feature:subjects:mergeDebugJniLibFolders
+429:> Task :feature:subjects:mergeDebugNativeLibs NO-SOURCE
+430:> Task :feature:timer:mergeDebugNativeLibs NO-SOURCE
+431:> Task :feature:timer:copyDebugJniLibsProjectOnly
+432:> Task :feature:subjects:copyDebugJniLibsProjectOnly
+433:> Task :system:presence:mergeDebugJniLibFolders
+434:> Task :system:blocker:mergeDebugJniLibFolders
+435:> Task :system:blocker:mergeDebugNativeLibs NO-SOURCE
+436:> Task :system:presence:mergeDebugNativeLibs NO-SOURCE
+437:> Task :system:presence:copyDebugJniLibsProjectOnly
+438:> Task :system:timer:mergeDebugJniLibFolders
+439:> Task :system:blocker:copyDebugJniLibsProjectOnly
+440:> Task :system:timer:mergeDebugNativeLibs NO-SOURCE
+441:> Task :app:validateSigningDebug
+442:> Task :app:writeDebugAppMetadata
+443:> Task :app:writeDebugSigningConfigVersions
+444:> Task :system:timer:copyDebugJniLibsProjectOnly
+445:> Task :app:kspDebugKotlin
+446:> Task :app:mergeDebugNativeLibs
+448:> Task :app:stripDebugDebugSymbols
+451:> Task :app:compileDebugKotlin
+452:> Task :app:processDebugJavaRes
+453:> Task :app:compileDebugJavaWithJavac
+454:> Task :app:hiltCollectClassesDebug
+455:> Task :app:hiltAggregateDepsDebug
+456:> Task :app:mergeDebugJavaResource
+457:> Task :app:hiltJavaCompileDebug
+458:> Task :app:transformDebugClassesWithAsm
+459:> Task :app:dexBuilderDebug
+460:> Task :app:mergeProjectDexDebug
+461:> Task :app:packageDebug
+462:> Task :app:assembleDebug
+463:> Task :app:createDebugApkListingFileRedirect
+468:BUILD SUCCESSFUL in 4m 14s
