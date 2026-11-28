@@ -71,7 +71,7 @@ export function App() {
 
   const storageError = store.storageError.value;
   useEffect(() => {
-    if (storageError) showToast("This browser isn't saving Lock In's data. Turn off Private Browsing or free up storage, or it'll be gone when you close Lock In.", { duration: 0 });
+    if (storageError) showToast("This browser isn't saving Lock In's data, so it'll be gone when you close Lock In. Turn off cookie blocking or Private Browsing, or free up storage.", { duration: 0 });
   }, [storageError]);
 
   let screen;
