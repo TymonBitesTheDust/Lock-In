@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/images/banner.png" alt="Lock In: a study timer, planner and app blocker for students on Android" width="880">
+  <img src="docs/images/banner.png" alt="Lock In: a study timer, planner and focus tool for students on iPhone and Android" width="880">
 </p>
 
 # Lock In
@@ -9,7 +9,8 @@ Lock In is a study timer for Android and iPhone. Pick a subject, tap start and p
 | Device | What to download | Needs |
 |---|---|---|
 | **Android** | [`Lock-In.apk`](../../releases/latest/download/Lock-In.apk), the app | Android 8.0 or later. Uses the internet only for study groups |
-| **iPhone, iPad, computers** | [Lock In in Safari](https://tymonbitesthedust.github.io/Lock-In/), added to your Home Screen | iOS 16 or later. [Setup steps](#iphone-and-ipad) |
+| **iPhone, iPad** | [Lock In in Safari](https://tymonbitesthedust.github.io/Lock-In/), added to your Home Screen | iOS 16 or later. [Setup steps](#iphone-and-ipad) |
+| **Computers** | [The same link](https://tymonbitesthedust.github.io/Lock-In/) in Chrome, Edge, Safari or Firefox | Nothing to install |
 
 > Lock In is inspired by Yeolpumta (YPT) but isn't affiliated with it.
 
@@ -185,9 +186,16 @@ iOS doesn't let apps outside the App Store cover or block other apps, so Lock In
   <img src="docs/images/iphone.png" alt="Lock In on an iPhone-sized screen: timer home, a running session, the planner and weekly stats" width="880">
 </p>
 
-1. Open **[Lock In](https://tymonbitesthedust.github.io/Lock-In/)** in **Safari**.
-2. Tap **Share**, then **Add to Home Screen**, then **Add**.
-3. Open Lock In from your Home Screen from now on. It works offline, and Safari won't clear its data the way it can for websites you haven't opened for a week.
+**Install it.** No App Store needed: Lock In runs in Safari and goes on your Home Screen like any other app.
+
+<p align="center">
+  <img src="docs/images/iphone-install.png" alt="Four steps: open the link in Safari and tap the three-dot button, tap Share, tap Add to Home Screen, then keep Open as Web App on and open Lock In from the Home Screen" width="880">
+</p>
+
+1. On your iPhone, open **Safari** and go to **[tymonbitesthedust.github.io/Lock-In](https://tymonbitesthedust.github.io/Lock-In/)**.
+2. Tap **⋯** next to the address bar, then **Share**. On older iPhones, tap the **Share** button (a square with an arrow) at the bottom of the screen.
+3. Scroll down and tap **Add to Home Screen**. Keep **Open as Web App** turned on, then tap **Add**.
+4. Open **Lock In** from your Home Screen, and always use this icon rather than a Safari tab: the two keep separate data. From the Home Screen it works offline, and Safari won't clear its data the way it can for websites you haven't opened for a week.
 
 **Your allowed apps.** Add them in **Settings → Focus protection → Add an app**: pick a common one (Music, Notes, Calendar, Books, Files, Spotify, Notion), or type an app's link or the name of a Shortcut that opens it. For any app, make a Shortcut in the Shortcuts app with **Open App**. They show under the clock during every focus round, like the lock screen on Android.
 
@@ -203,6 +211,10 @@ iOS doesn't let apps outside the App Store cover or block other apps, so Lock In
 Now starting a session switches the Focus on, and leaving Lock In shows just your allowed apps. For apps that must stay closed, Focus protection also walks you through **Screen Time** limits.
 
 **Different from Android.** Time always keeps counting, but the end-of-round chime only plays while Lock In is open, and there's no notification with a live clock. Lock In can keep the screen on during a session instead. Data stays on the device you use; the web app and the Android app don't share it, except for study groups.
+
+**Updates** install themselves. When Lock In says a new version is ready, tap **Reload**.
+
+**"This browser isn't saving Lock In's data."** Lock In can't write to the device's storage, usually because **Block All Cookies** is on in Safari's settings or the iPhone is full. Turn it off or free up space. While storage is blocked, anything you do is lost when you close Lock In. If the phone is only full, a running session keeps counting and is saved as soon as there's room.
 
 How it's built: [web/README.md](web/README.md).
 
