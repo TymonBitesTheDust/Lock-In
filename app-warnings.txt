@@ -1,0 +1,122 @@
+11-28 13:25:33.938  1351  1646 W .apps.wellbeing: Long monitor contention with owner Blocking Thread #2 (1642) at android.content.IContentProvider android.app.ActivityThread.acquireProvider(android.content.Context, java.lang.String, int, boolean)(ActivityThread.java:7861) waiters=0 in android.content.IContentProvider android.app.ActivityThread.acquireProvider(android.content.Context, java.lang.String, int, boolean) for 1.744s
+11-28 13:25:34.002  1949  1949 W app.lockin: Unexpected CPU variant for x86: x86_64.
+11-28 13:25:34.002  1949  1949 W app.lockin: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, default
+11-28 13:25:34.032  1949  1949 W ziparchive: Unable to open '/data/app/~~0NhAw_kQgDVmZ6oft1gt4w==/app.lockin-vYPoLuXoD9sQuYnD9Az2xQ==/base.dm': No such file or directory
+11-28 13:25:34.032  1949  1949 W ziparchive: Unable to open '/data/app/~~0NhAw_kQgDVmZ6oft1gt4w==/app.lockin-vYPoLuXoD9sQuYnD9Az2xQ==/base.dm': No such file or directory
+11-28 13:25:34.898   907  1421 E SurfaceSyncGroup: Failed to receive transaction ready in 1000ms. Marking SurfaceSyncGroup(wmsSync-VRI[lockin]#2) as ready
+11-28 13:25:34.899   907  1421 E SurfaceSyncGroup: Failed to receive transaction ready in 1000ms. Marking SurfaceSyncGroup(VRI[lockin]#3) as ready
+11-28 13:25:35.270   550   577 E AppHibernationService: Package app.lockin is not installed for user 0
+11-28 13:25:35.277   550   577 E AppHibernationService: Package app.lockin is not installed for any user
+11-28 13:25:35.284   550   577 E AppHibernationService: Package app.lockin is not installed for user 0
+11-28 13:25:35.285   550   577 E AppHibernationService: Package app.lockin is not installed for any user
+11-28 13:25:36.682   550   571 W InputManager-JNI: Input channel object 'e214d01 app.lockin/app.lockin.MainActivity (client)' was disposed without first being removed with the input manager!
+11-28 13:25:37.634  1949  1949 W app.lockin: Accessing hidden method Landroid/os/SystemProperties;->addChangeCallback(Ljava/lang/Runnable;)V (unsupported, reflection, allowed)
+11-28 13:25:37.726   550   575 W ziparchive: Unable to open '/data/app/~~0NhAw_kQgDVmZ6oft1gt4w==/app.lockin-vYPoLuXoD9sQuYnD9Az2xQ==/base.dm': No such file or directory
+11-28 13:25:37.921   550  2054 W InputManager-JNI: Input channel object 'f1abb8c Splash Screen app.lockin (client)' was disposed without first being removed with the input manager!
+11-28 13:25:38.461   550   569 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~0NhAw_kQgDVmZ6oft1gt4w==/app.lockin-vYPoLuXoD9sQuYnD9Az2xQ==/base.apk' with 1 weak references
+11-28 13:25:38.916   550   971 W PackageConfigPersister: App-specific configuration not found for packageName: app.lockin and userId: 0
+11-28 13:25:41.911  1437  1459 W ogle.android.as: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~0NhAw_kQgDVmZ6oft1gt4w==/app.lockin-vYPoLuXoD9sQuYnD9Az2xQ==/base.apk' with 1 weak references
+11-28 13:25:42.401  1220  1829 W FontLog : No resolver, short-circuit {Noto Color Emoji Compat, wdth 100.0, wght 400, ital 0.0, bestEffort false} for app.lockin to failure [CONTEXT service_id=132 ]
+11-28 13:25:43.497  1165  1173 W s.nexuslauncher: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~0NhAw_kQgDVmZ6oft1gt4w==/app.lockin-vYPoLuXoD9sQuYnD9Az2xQ==/base.apk' with 1 weak references
+11-28 13:25:44.322  1949  1958 W app.lockin: Cleared Reference was only reachable from finalizer (only reported once)
+11-28 13:25:44.372  1949  1960 W app.lockin: ApkAssets: Deleting an ApkAssets object '/data/resource-cache/com.android.systemui-neutral-Z2Ac.frro' with 1 weak references
+11-28 13:25:44.372  1949  1960 W app.lockin: ApkAssets: Deleting an ApkAssets object '/data/resource-cache/com.android.systemui-accent-lI3z.frro' with 1 weak references
+11-28 13:25:44.373  1949  1960 W app.lockin: ApkAssets: Deleting an ApkAssets object '/data/resource-cache/com.android.systemui-dynamic-rEV7.frro' with 1 weak references
+11-28 13:25:47.801  1165  1173 W s.nexuslauncher: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~0NhAw_kQgDVmZ6oft1gt4w==/app.lockin-vYPoLuXoD9sQuYnD9Az2xQ==/base.apk' with 1 weak references
+11-28 13:25:49.698   550  1893 W PackageConfigPersister: App-specific configuration not found for packageName: app.lockin and userId: 0
+11-28 13:25:50.765  1392  1399 W gle.android.gms: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~0NhAw_kQgDVmZ6oft1gt4w==/app.lockin-vYPoLuXoD9sQuYnD9Az2xQ==/base.apk' with 1 weak references
+11-28 13:25:53.937   550  1782 W PackageConfigPersister: App-specific configuration not found for packageName: app.lockin and userId: 0
+11-28 13:25:53.976   550  1756 W PackageConfigPersister: App-specific configuration not found for packageName: app.lockin and userId: 0
+11-28 13:25:54.674   907   916 W ndroid.systemui: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~0NhAw_kQgDVmZ6oft1gt4w==/app.lockin-vYPoLuXoD9sQuYnD9Az2xQ==/base.apk' with 1 weak references
+11-28 13:25:55.824  1949  1949 W InteractionJankMonitor: Initializing without READ_DEVICE_CONFIG permission. enabled=true, interval=1, missedFrameThreshold=3, frameTimeThreshold=64, package=app.lockin
+11-28 13:25:57.121  1392  1399 W gle.android.gms: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~0NhAw_kQgDVmZ6oft1gt4w==/app.lockin-vYPoLuXoD9sQuYnD9Az2xQ==/base.apk' with 1 weak references
+11-28 13:26:01.427   550  1042 W InputManager-JNI: Input channel object 'f432cb8 app.lockin/app.lockin.MainActivity (client)' was disposed without first being removed with the input manager!
+11-28 13:26:02.201   550  1166 W PackageConfigPersister: App-specific configuration not found for packageName: app.lockin and userId: 0
+11-28 13:26:02.334  1091  1101 W ndroid.settings: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~0NhAw_kQgDVmZ6oft1gt4w==/app.lockin-vYPoLuXoD9sQuYnD9Az2xQ==/base.apk' with 1 weak references
+11-28 13:26:03.714  1392  1399 W gle.android.gms: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~0NhAw_kQgDVmZ6oft1gt4w==/app.lockin-vYPoLuXoD9sQuYnD9Az2xQ==/base.apk' with 1 weak references
+11-28 13:26:06.335   550  1042 W PackageConfigPersister: App-specific configuration not found for packageName: app.lockin and userId: 0
+11-28 13:26:06.542  1949  1949 E FrameTracker: force finish cuj, time out: J<IME_INSETS_SHOW_ANIMATION::0@1@app.lockin>
+11-28 13:26:06.726  3492  3563 E BlockableFutures: Cannot block on non-blocking thread
+11-28 13:26:06.726  3492  3563 E BlockableFutures: java.lang.IllegalStateException: Cannot block on non-blocking thread: BG Thread #2
+11-28 13:26:09.057  1392  1399 W gle.android.gms: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~0NhAw_kQgDVmZ6oft1gt4w==/app.lockin-vYPoLuXoD9sQuYnD9Az2xQ==/base.apk' with 1 weak references
+11-28 13:26:10.558   550   988 W PackageConfigPersister: App-specific configuration not found for packageName: app.lockin and userId: 0
+11-28 13:26:10.561   550  1540 W PackageConfigPersister: App-specific configuration not found for packageName: app.lockin and userId: 0
+11-28 13:26:16.336   550  1756 W InputManager-JNI: Input channel object '82bbff8 app.lockin/app.lockin.MainActivity (client)' was disposed without first being removed with the input manager!
+11-28 13:26:16.680   550   988 W PackageConfigPersister: App-specific configuration not found for packageName: app.lockin and userId: 0
+11-28 13:26:21.348  1549  1801 W earchbox:search: Long monitor contention with owner Blocking Thread #10 (2622) at void com.google.android.apps.gsa.i.d.c(com.google.android.apps.gsa.i.c)(PG:130) waiters=0 in void com.google.android.apps.gsa.i.d.c(com.google.android.apps.gsa.i.c) for 162ms
+11-28 13:26:21.424  1949  1949 E FrameTracker: force finish cuj, time out: J<IME_INSETS_SHOW_ANIMATION::0@1@app.lockin>
+11-28 13:26:25.159   550   569 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~0NhAw_kQgDVmZ6oft1gt4w==/app.lockin-vYPoLuXoD9sQuYnD9Az2xQ==/base.apk' with 1 weak references
+11-28 13:26:28.005  1091  1101 W ndroid.settings: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~0NhAw_kQgDVmZ6oft1gt4w==/app.lockin-vYPoLuXoD9sQuYnD9Az2xQ==/base.apk' with 1 weak references
+11-28 13:26:31.718  1091  1101 W ndroid.settings: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~0NhAw_kQgDVmZ6oft1gt4w==/app.lockin-vYPoLuXoD9sQuYnD9Az2xQ==/base.apk' with 1 weak references
+11-28 13:26:34.876   550  1757 W PackageConfigPersister: App-specific configuration not found for packageName: app.lockin and userId: 0
+11-28 13:26:42.674  1351  1359 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~0NhAw_kQgDVmZ6oft1gt4w==/app.lockin-vYPoLuXoD9sQuYnD9Az2xQ==/base.apk' with 1 weak references
+11-28 13:26:53.259   550   569 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~0NhAw_kQgDVmZ6oft1gt4w==/app.lockin-vYPoLuXoD9sQuYnD9Az2xQ==/base.apk' with 1 weak references
+11-28 13:26:56.039  1392  1399 W gle.android.gms: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~0NhAw_kQgDVmZ6oft1gt4w==/app.lockin-vYPoLuXoD9sQuYnD9Az2xQ==/base.apk' with 1 weak references
+11-28 13:27:11.983   550  1757 W PackageConfigPersister: App-specific configuration not found for packageName: app.lockin and userId: 0
+11-28 13:27:11.989   550  1757 W PackageConfigPersister: App-specific configuration not found for packageName: app.lockin and userId: 0
+11-28 13:27:14.701   550  1782 W PackageConfigPersister: App-specific configuration not found for packageName: app.lockin and userId: 0
+11-28 13:27:15.861  1949  1949 W FrameTracker: Missed App frame:UNKNOWN: 74, 8450, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@app.lockin>
+11-28 13:27:15.861  1949  1949 W FrameTracker: Missed SF frame:UNKNOWN: 74, 8450, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@app.lockin>
+11-28 13:27:18.378   550  1782 W PackageConfigPersister: App-specific configuration not found for packageName: app.lockin and userId: 0
+11-28 13:27:21.551   550  1536 W PackageConfigPersister: App-specific configuration not found for packageName: app.lockin and userId: 0
+11-28 13:27:21.553   550  1536 W PackageConfigPersister: App-specific configuration not found for packageName: app.lockin and userId: 0
+11-28 13:27:25.891   550  1782 W InputManager-JNI: Input channel object 'f1d84d3 app.lockin/app.lockin.MainActivity (client)' was disposed without first being removed with the input manager!
+11-28 13:27:26.076  1949  1949 E FrameTracker: force finish cuj, time out: J<IME_INSETS_HIDE_ANIMATION::1@1@app.lockin>
+11-28 13:27:26.278   550   988 W PackageConfigPersister: App-specific configuration not found for packageName: app.lockin and userId: 0
+11-28 13:27:30.777   550  1781 W PackageConfigPersister: App-specific configuration not found for packageName: app.lockin and userId: 0
+11-28 13:27:31.985  1949  1949 E FrameTracker: force finish cuj, time out: J<IME_INSETS_SHOW_ANIMATION::0@1@app.lockin>
+11-28 13:27:33.549  1949  1949 W app.lockin: Accessing hidden method Landroid/view/ViewTreeObserver;->dispatchOnScrollChanged()V (unsupported, reflection, allowed)
+11-28 13:27:54.946   550  1539 W PackageConfigPersister: App-specific configuration not found for packageName: app.lockin and userId: 0
+11-28 13:28:05.429  1949  1949 E FrameTracker: force finish cuj, time out: J<IME_INSETS_SHOW_ANIMATION::0@1@app.lockin>
+11-28 13:28:14.784  1949  1960 W app.lockin: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/Camera2/Camera2.apk' with 1 weak references
+11-28 13:28:14.784  1949  1960 W app.lockin: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~2oDTh8jMiGfE0a9gZr01Fg==/com.android.chrome-mVr7XKzoPXWDz0k6uhE7JA==/Chrome.apk' with 1 weak references
+11-28 13:28:14.784  1949  1960 W app.lockin: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~ufBxd49aGd_HDoriIS9QYQ==/com.google.android.trichromelibrary_636771938-a4tIMzpqqqrqOFQoogXgxw==/TrichromeLibrary.apk' with 1 weak references
+11-28 13:28:14.784  1949  1960 W app.lockin: ApkAssets: Deleting an ApkAssets object '<empty> and /system_ext/priv-app/SettingsGoogle/SettingsGoogle.apk' with 1 weak references
+11-28 13:28:14.785  1949  1960 W app.lockin: ApkAssets: Deleting an ApkAssets object '/product/overlay/SettingsGoogle__sdk_gphone64_x86_64__auto_generated_rro_product.apk' with 1 weak references
+11-28 13:28:14.785  1949  1960 W app.lockin: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/Drive/Drive.apk' with 1 weak references
+11-28 13:28:14.785  1949  1960 W app.lockin: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/Maps/Maps.apk' with 1 weak references
+11-28 13:28:14.786  1949  1960 W app.lockin: ApkAssets: Deleting an ApkAssets object '<empty> and /product/priv-app/PrebuiltBugle/PrebuiltBugle.apk' with 1 weak references
+11-28 13:28:14.786  1949  1960 W app.lockin: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/Photos/Photos.apk' with 1 weak references
+11-28 13:28:14.786  1949  1960 W app.lockin: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/YouTubeMusicPrebuilt/YouTubeMusicPrebuilt.apk' with 1 weak references
+11-28 13:28:14.787  1949  1960 W app.lockin: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/CalendarGooglePrebuilt/CalendarGooglePrebuilt.apk' with 1 weak references
+11-28 13:28:14.787  1949  1960 W app.lockin: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/GoogleContacts/GoogleContacts.apk' with 1 weak references
+11-28 13:28:14.787  1949  1960 W app.lockin: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/PrebuiltDeskClockGoogle/PrebuiltDeskClockGoogle.apk' with 1 weak references
+11-28 13:28:14.787  1949  1960 W app.lockin: ApkAssets: Deleting an ApkAssets object '<empty> and /product/priv-app/GoogleDialer/GoogleDialer.apk' with 1 weak references
+11-28 13:28:14.788  1949  1960 W app.lockin: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/PrebuiltGmail/PrebuiltGmail.apk' with 1 weak references
+11-28 13:28:14.788  1949  1960 W app.lockin: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/YouTube/YouTube.apk' with 1 weak references
+11-28 13:28:14.788  1949  1960 W app.lockin: ApkAssets: Deleting an ApkAssets object '<empty> and /product/priv-app/SafetyHubPrebuilt/SafetyHubPrebuilt.apk' with 1 weak references
+11-28 13:28:14.789  1949  1960 W app.lockin: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/DocumentsUIGoogle/DocumentsUIGoogle.apk' with 1 weak references
+11-28 13:28:14.789  1949  1960 W app.lockin: ApkAssets: Deleting an ApkAssets object '<empty> and /product/priv-app/Velvet/Velvet.apk' with 1 weak references
+11-28 13:28:17.909   550   988 W PackageConfigPersister: App-specific configuration not found for packageName: app.lockin and userId: 0
+11-28 13:28:26.807  1949  1949 E FrameTracker: force finish cuj, time out: J<IME_INSETS_HIDE_ANIMATION::1@1@app.lockin>
+11-28 13:28:28.971   550  1781 W PackageConfigPersister: App-specific configuration not found for packageName: app.lockin and userId: 0
+11-28 13:28:34.710   550  1539 W InputManager-JNI: Input channel object 'f6008d7 app.lockin (client)' was disposed without first being removed with the input manager!
+11-28 13:28:35.020   550   575 W ziparchive: Unable to open '/data/app/~~0NhAw_kQgDVmZ6oft1gt4w==/app.lockin-vYPoLuXoD9sQuYnD9Az2xQ==/base.dm': No such file or directory
+11-28 13:28:35.109   550  1539 W PackageConfigPersister: App-specific configuration not found for packageName: app.lockin and userId: 0
+11-28 13:28:39.600  1165  1173 W s.nexuslauncher: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~0NhAw_kQgDVmZ6oft1gt4w==/app.lockin-vYPoLuXoD9sQuYnD9Az2xQ==/base.apk' with 1 weak references
+11-28 13:28:40.889   550  1536 W PackageConfigPersister: App-specific configuration not found for packageName: app.lockin and userId: 0
+11-28 13:28:47.273   550  2056 W PackageConfigPersister: App-specific configuration not found for packageName: app.lockin and userId: 0
+11-28 13:28:47.303   550  2056 W InputManager-JNI: Input channel object '86fdc5c app.lockin (client)' was disposed without first being removed with the input manager!
+11-28 13:28:53.787   550   575 W ziparchive: Unable to open '/data/app/~~0NhAw_kQgDVmZ6oft1gt4w==/app.lockin-vYPoLuXoD9sQuYnD9Az2xQ==/base.dm': No such file or directory
+11-28 13:28:53.926   550  1539 W PackageConfigPersister: App-specific configuration not found for packageName: app.lockin and userId: 0
+11-28 13:28:57.098  1949  1960 W app.lockin: ApkAssets: Deleting an ApkAssets object '<empty> and /product/priv-app/GoogleDialer/GoogleDialer.apk' with 1 weak references
+11-28 13:28:57.099  1949  1960 W app.lockin: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/GoogleContacts/GoogleContacts.apk' with 1 weak references
+11-28 13:28:57.104  1949  1960 W app.lockin: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/CalendarGooglePrebuilt/CalendarGooglePrebuilt.apk' with 1 weak references
+11-28 13:29:00.806   550   988 W PackageConfigPersister: App-specific configuration not found for packageName: app.lockin and userId: 0
+11-28 13:29:00.819   550  1539 W InputManager-JNI: Input channel object '2a14ed5 app.lockin/app.lockin.MainActivity (client)' was disposed without first being removed with the input manager!
+11-28 13:29:01.272   550   572 W PackageConfigPersister: App-specific configuration not found for packageName: app.lockin and userId: 0
+11-28 13:29:16.838   550  1782 W PackageConfigPersister: App-specific configuration not found for packageName: app.lockin and userId: 0
+11-28 13:29:16.848   550  1782 W InputManager-JNI: Input channel object 'f0325ee app.lockin/app.lockin.MainActivity (client)' was disposed without first being removed with the input manager!
+11-28 13:29:17.220   550   572 W PackageConfigPersister: App-specific configuration not found for packageName: app.lockin and userId: 0
+11-28 13:29:17.315  1949  1960 W app.lockin: ApkAssets: Deleting an ApkAssets object '/data/resource-cache/com.android.systemui-neutral-Z2Ac.frro' with 1 weak references
+11-28 13:29:17.315  1949  1960 W app.lockin: ApkAssets: Deleting an ApkAssets object '/data/resource-cache/com.android.systemui-accent-lI3z.frro' with 1 weak references
+11-28 13:29:17.315  1949  1960 W app.lockin: ApkAssets: Deleting an ApkAssets object '/data/resource-cache/com.android.systemui-dynamic-rEV7.frro' with 1 weak references
+11-28 13:29:17.417  1165  1173 W s.nexuslauncher: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~0NhAw_kQgDVmZ6oft1gt4w==/app.lockin-vYPoLuXoD9sQuYnD9Az2xQ==/base.apk' with 1 weak references
+11-28 13:29:18.079  1351  1359 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~0NhAw_kQgDVmZ6oft1gt4w==/app.lockin-vYPoLuXoD9sQuYnD9Az2xQ==/base.apk' with 1 weak references
+11-28 13:29:45.709   550  1781 W PackageConfigPersister: App-specific configuration not found for packageName: app.lockin and userId: 0
+11-28 13:29:50.296   550   575 W ziparchive: Unable to open '/data/app/~~0NhAw_kQgDVmZ6oft1gt4w==/app.lockin-vYPoLuXoD9sQuYnD9Az2xQ==/base.dm': No such file or directory
+11-28 13:29:50.780   550  1781 W InputManager-JNI: Input channel object '1689987 app.lockin (client)' was disposed without first being removed with the input manager!
+11-28 13:29:50.826   550  1781 W PackageConfigPersister: App-specific configuration not found for packageName: app.lockin and userId: 0
+11-28 13:29:58.027  1949  1960 W app.lockin: ApkAssets: Deleting an ApkAssets object '<empty> and /product/priv-app/GoogleDialer/GoogleDialer.apk' with 1 weak references
+11-28 13:29:58.028  1949  1960 W app.lockin: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/GoogleContacts/GoogleContacts.apk' with 1 weak references
+11-28 13:29:58.029  1949  1960 W app.lockin: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/CalendarGooglePrebuilt/CalendarGooglePrebuilt.apk' with 1 weak references
